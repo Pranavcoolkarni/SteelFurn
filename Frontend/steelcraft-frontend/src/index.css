@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #FAFBFF; --bg2: #F1F3FA; --bg3: #E8EBF5;
+    --sf: #FFF; --sf2: #EEF0F8;
+    --br: rgba(15,28,60,.09); --br2: rgba(15,28,60,.2);
+    --dk: #0D2847; --dk2: #1A3D6B;
+    --ac: #C8820A; --ac2: #DA9418;
+    --tx: #0F172A; --tx2: #4A5568; --tx3: #94A3AF;
+    --re: #DC2626; --gr: #16A34A;
+    --s1: 0 1px 4px rgba(0,0,0,.06), 0 2px 8px rgba(0,0,0,.04);
+    --s2: 0 4px 20px rgba(0,0,0,.09);
+    --s3: 0 14px 50px rgba(0,0,0,.14);
+    --TH: 60px; --BH: 64px;
+  }
+  
+  .dark {
+    --bg: #07101E; --bg2: #0C1828; --bg3: #07101E;
+    --sf: #101D33; --sf2: #172437;
+    --br: rgba(255,255,255,.08); --br2: rgba(255,255,255,.16);
+    --dk: #1A3D6B; --dk2: #254E88;
+    --tx: #EDF2FF; --tx2: #8FA3BF; --tx3: #4A6080;
+    --s1: 0 1px 4px rgba(0,0,0,.35), 0 2px 8px rgba(0,0,0,.25);
+    --s2: 0 4px 20px rgba(0,0,0,.42);
+    --s3: 0 14px 50px rgba(0,0,0,.55);
+  }
+
+  body {
+    @apply font-inter bg-bg text-tx overflow-x-hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-thumb { background: var(--br2); border-radius: 3px; }
